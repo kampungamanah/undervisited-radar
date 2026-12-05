@@ -5,7 +5,7 @@
 ![Reward](https://make.fun/badge/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/kampungamanah/undervisited-radar/reward.svg)
 
 Built for the make.fun bounty
-[Undervisited Radar: Rank the Next Roblox Breakout](https://make.fun/c/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4).
+[Undervisited Radar: Rank the Next Roblox Breakout](https://make.fun/bounty/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4).
 The task: read one snapshot of game records (name, creator, total visits,
 favorites, average session length, days since release, and the last 14 days
 of daily visits), and write a ranked shortlist of at most ten games that are
